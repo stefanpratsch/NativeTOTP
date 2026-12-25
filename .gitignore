@@ -1,0 +1,42 @@
+# Build and packaging output
+/build/
+[Bb]in/
+[Oo]bj/
+*.dll
+*.pdb
+*.mdb
+*.plgx
+*.plgx.txt
+*.zip
+*.nupkg
+*.log
+
+# Local KeePass installation, databases and key files
+/KeePass*/
+KeePass*.exe
+KeePass*.config.xml
+KeePass*.config.xml.*
+*.kdbx
+*.kdbx.*
+*.kdb
+*.key
+*.keyx
+
+# IDE and user-specific settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+*.DotSettings.user
+*.userprefs
+*.sln.iml
+TestResults/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
